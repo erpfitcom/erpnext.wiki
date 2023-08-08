@@ -4,9 +4,9 @@ https://github.com/search?q=repo%3Aerpfitcom%2Ferpnext%20fix(Point%20of%20Sale)&
 1. POS Profile without Item Group
 2. Bundle with Stock item's qty = 0 `ZeroDivisionError: float division by zero`
 
-## Customer List: New Customer (modal form) support ward, district
+## Customer List: New Customer (modal form) add ward & district
 
-- Requirements: Customize DocType Customer, add ward & district
+- Requirements: Customize DocType Customer, add `custom_`ward & `custom_`district
 
 https://github.com/erpfitcom/erpnext/commit/c3e151c24baf2c2c8104733244f0499421fee535
 https://github.com/erpfitcom/erpnext/commit/3169ca1a19424efcd0596687be555247b02a2068
