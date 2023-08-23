@@ -3,6 +3,7 @@ https://github.com/search?q=repo%3Aerpfitcom%2Ferpnext%20fix(Point%20of%20Sale)&
 
 1. POS Profile without Item Group
 2. Bundle with Stock item's qty = 0 `ZeroDivisionError: float division by zero`
+3. [Submit POS Order with 100% discount.](https://github.com/erpfitcom/erpnext/commit/434a5abc4c1c1029d28cb8fa21678f23a104655b)
 
 ## Customer List: New Customer (modal form) add ward & district
 
